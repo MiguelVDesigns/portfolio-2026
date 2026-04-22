@@ -1,0 +1,21 @@
+.container {
+  height: 100vh;
+  width: 100%;
+  overflow-y: auto; /* Allows normal scrolling */
+  overflow-x: hidden;
+  
+  /* THE MAGIC LINE for smooth gliding */
+  scroll-behavior: smooth; 
+}
+
+section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+
+  /* This ensures the section stops BELOW your fixed header */
+  /* 120px accounts for the 2rem top margin + the navbar height */
+  scroll-margin-top: 0px;
+}

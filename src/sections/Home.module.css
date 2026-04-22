@@ -1,0 +1,81 @@
+.heroContent {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 2rem;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.title {
+  font-family: 'Audiowide', sans-serif; 
+  font-size: clamp(4rem, 12vw, 8rem);
+  font-weight: 800;
+  line-height: 1.1; 
+  margin-bottom: 1.5rem; 
+  color: #030b42; 
+}
+
+.role {
+  font-family: 'Audiowide', sans-serif;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 400;
+  color: #6a75f6; 
+  margin-bottom: 1rem;
+}
+
+.status {
+  font-family: 'Audiowide', sans-serif;
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  font-weight: 400;
+  color: #030b42;
+  margin-bottom: 0;
+}
+
+.lokul {
+  color: #6a75f6;
+}
+
+
+.actionArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem; 
+  margin-top: 4rem; 
+  animation: floatGroup 3s ease-in-out infinite; 
+}
+
+.cta {
+  font-family: 'Audiowide', sans-serif;
+  display: inline-block;
+  padding: 1rem 2.5rem; 
+  background-color: #7886ba; 
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 100px;
+  font-size: 32px;
+  border: 3px solid #030b42; 
+  box-shadow: 0 10px 40px rgba(106, 117, 246, 0.25); 
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1); 
+}
+
+.cta:hover {
+  transform: scale(1.03); 
+  box-shadow: 0 15px 50px rgba(106, 117, 246, 0.4); 
+  background-color: #6a75f6; 
+}
+
+.arrow {
+  font-size: 1.8rem;
+  color: #030b42;
+}
+
+@keyframes floatGroup {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(12px); }
+}
